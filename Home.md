@@ -72,7 +72,7 @@
 
 ### 8.大功告成！
   完成文件操作后，回到主界面，可以看到左侧的目录展示窗口中已经刷新。同时文件夹已经拥有了它的新名字，我们为"dir1"和"dir2"加上了名为"mrt_"的前缀。
-    <p align="center">
+  <p align="center">
   <img src="https://github.com/LunarConcerto/MRT/blob/V1.0.0/img/img8.png?raw=true"alt="tutorial">
 </p>
 
